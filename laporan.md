@@ -8,4 +8,5 @@
 ### A. Pendahuluan
 Searching merupakan proses menemukan data atau elemen tertentu di dalam kumpulan data (seperti array) berdasarkan kriteria atau kata kunci tertentu. Searching yang kami uji ini ada 2, yaitu linear search dan binary search. Linear search adalah algoritma pencarian sederhana yang memeriksa elemen dalam sebuah array atau daftar satu per satu secara berurutan dari awal hingga akhir sampai target ditemukan atau seluruh data selesai diperiksa. Binary Search adalah algoritma pencarian data yang bekerja dengan cara membagi ruang pencarian menjadi dua bagian secara berulang pada kumpulan data yang sudah terurut hingga nilai target ditemukan.
 
+### D. Hasil Uji
 ![Tampilan Proyek](https://github.com/fais-cloud/kelompok4/blob/main/tabel.png)
